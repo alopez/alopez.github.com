@@ -5,6 +5,9 @@ layout: default
 
 Interest in NLP is higher than ever. As a result, I'm not able to respond personally to every prospective student who wants to work with me, and I have no capacity to meet with prospective students. In fact, there's a good chance that you're reading this because I referred you to this page. I don't say this to discourage you, or because I'm uninterested in your application---if what you read below sounds interesting, please do apply. I wrote this advice page to help you: it summarizes the advice that I used to discuss with applicants individually, and I keep it up-to-date. If your application is shortlisted, we will get a chance to talk during the interview process, and additional opportunities if your application is progressed further.
 
+## Before you email me
+Please read the advice below first. If you have a question about anything that isn't answered there, then by all means [email me](email). I've read all kinds of text written by many, many students, and I am always happy to read something written in a person's own unique voice. Don't worry about making a mistake, or your mastery of English! So if you do email me, please **do not include text written or edited by an LLM**, which erases the thing about you that I'm most interested in. [It's rude](https://nsaphra.net/post/uncanny/).
+
 ## Research topics
 
 I've worked in natural language processing (NLP) for a quarter of century. For most of that time, it was a small, obscure interdisciplinary research area that, at its best, pulled together insights from computer science, linguistics, cognitive science, mathematics, and other areas. 
@@ -32,7 +35,7 @@ I am looking for PhD students to work on the above topics starting in September 
 
 **You cannot apply by emailing your documents to me.** You must use the university's common application system, which you can find in the application guidance links below. I supervise students in two different programs:
 
-- PhD students in the [Centre for Doctoral Training in Designing Responsible Natural Language Processing](https://www.responsiblenlp.org). This is a four-year program combining three years of research with a year of formal taught elements, including some that are project-based. It is structured in a way that permits some exploration in the early part of the PhD [Read the application guidance](https://responsiblenlp.org/how-to-apply/).
+- PhD students in the [Centre for Doctoral Training in Designing Responsible Natural Language Processing](https://www.responsiblenlp.org). This is a four-year program combining three years of research with a year of formal taught elements, including some that are project-based. It is structured in a way that permits some exploration in the early part of the PhD [Read the application guidance](https://responsiblenlp.org/how-to-apply/). **Note that the stage 1 deadline for applications to be considered for 2027 entry has passed.**
 - PhD students in the [Institute for Language, Cognition, and Computation](http://www.ilcc.inf.ed.ac.uk/). This is a three-year research-only program, and is generally only appropriate for students with past research experience and very clear idea of what they want to accomplish during their PhD. [Read the application guidance](http://web.inf.ed.ac.uk/ilcc/study-with-us).
 
 My interests are interdisciplinary and I may be able to supervise students on other programmes within the university, if they relate to my research. But please only apply to programmes that you are _genuinely interested in_. Applicants who submit to many unrelated programmes across schools and colleges are routinely rejected because they don't appear to be committed to any particular area of study, and a PhD definitely requires that commitment. 
@@ -80,6 +83,3 @@ If you are an MSc, MInf, or undergraduate student, the most likely way for us to
 
 ## Prospective Postdocs
 I do not currently have any openings for postdocs. You are welcome to contact me if you expect to be looking for a postdoc in the future. It's a good idea to do this half a year or even a year in advance, since it often takes time (and luck) to find funding. We may be able to work something out in less time, but there are few guarantees in research funding.
-
-# Emailing me
-If you've read the above advice and you have a question about anything that isn't answered there, by all means [email me](email). You should know that I've read all kinds of text written by many different human authors, and I am always happy to read something written in a person's authentic voice. Especially if that person is a student, and even if that person isn't a native English speaker or a polished writer. So if you do email me, please **do not include text written or edited by an LLM**, which erases the thing about you that I'm most interested in. [It's rude](https://nsaphra.net/post/uncanny/).
