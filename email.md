@@ -15,7 +15,7 @@ tl;dr
   - I don't have bandwidth to answer emails asking for jobs or studentships, or about university business that doesn't involve me.
 
 No AI slop.
-: I've read all kinds of writing by many different people, and I am always happy to read something written in your own voice. Especially if you are a student! Please do not send me an email written or polished by an AI system. [It's rude](https://nsaphra.net/post/uncanny/), and it erases your voice from the text.
+: I've read all kinds of writing by many different people, and I am always happy to read something that you wrote yourself. Especially if you are a student! Please do not send me an email written or polished by an AI system. It erases your voice from the text, and [it's rude](https://nsaphra.net/post/uncanny/).
 
 Do you have a specific question related to my published research? 
 : Email <nlpresearch.eloquent365@passfwd.com>, and please also email my coauthors, who
